@@ -1,0 +1,10 @@
+sample_no,species,error_rate,sepal_length_cm,sepal_width_cm,petal_length_cm,petal_width_cm
+134,virginica,0.94,6.3,2.8,5.1,1.5
+71,versicolor,0.92,5.9,3.2,4.8,1.8
+84,versicolor,0.88,6.0,2.7,5.1,1.6
+120,virginica,0.74,6.0,2.2,5.0,1.5
+78,versicolor,0.72,6.7,3.0,5.0,1.7
+107,virginica,0.72,4.9,2.5,4.5,1.7
+73,versicolor,0.36,6.3,2.5,4.9,1.5
+135,virginica,0.36,6.1,2.6,5.6,1.4
+130,virginica,0.26,7.2,3.0,5.8,1.6

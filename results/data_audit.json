@@ -1,0 +1,14 @@
+{
+  "n_rows": 150,
+  "n_missing": 0,
+  "class_counts": {
+    "setosa": 50,
+    "versicolor": 50,
+    "virginica": 50
+  },
+  "duplicate_rows": [
+    101,
+    142
+  ],
+  "version": "Fisher (1936) corrected values"
+}
